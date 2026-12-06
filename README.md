@@ -43,8 +43,9 @@ public/
 
 ```bash
 npm install
-echo OPENROUTER_API_KEY=your_key > .env   # needed only for the scanner
-npm start                                  # http://localhost:5050
+cp .env.example .env   # add OPENROUTER_API_KEY; needed only for the scanner
+npm start              # http://localhost:5050
+npm test               # server tests, no network or API key needed
 ```
 
 The API key stays on the server; the browser never sees it.

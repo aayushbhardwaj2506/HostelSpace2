@@ -1,11 +1,11 @@
 {
-  "name": "phase-5",
+  "name": "hostelspace",
   "version": "1.0.0",
-  "description": "A modern, premium static website for a student hostel — built with **HTML5, CSS3, and vanilla JavaScript only**. No frameworks, no build tools, no backend. Deploys as-is to GitHub Pages.",
+  "description": "Interactive hostel-room maps with a vision-LLM scanner that suggests where to store belongings. Express server plus a static HTML/CSS/JS frontend.",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
   },
   "keywords": [],
   "author": "",
@@ -16,5 +16,8 @@
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
